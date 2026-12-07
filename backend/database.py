@@ -2,7 +2,7 @@ import sqlite3
 import os
 from datetime import datetime
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "ziyofat.db")
+DB_PATH = "/tmp/ziyofat.db" if os.environ.get("VERCEL") else os.path.join(os.path.dirname(__file__), "ziyofat.db")
 
 
 def get_connection():
